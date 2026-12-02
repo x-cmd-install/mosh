@@ -38,22 +38,22 @@ x install mosh
 
 ## 流行度
 
-- **Star**: 14,699 · **Fork**: 884 · **开放 issue**: 955 · **贡献者**: 68
+- **Star**: 14,702 · **Fork**: 885 · **开放 issue**: 955 · **贡献者**: 68
 
 ## 累计统计
 
-- **发布数**: 13 · **已合并 PR**: 154 · **开放 PR**: 68 · **已关闭 issue**: 784 · **开放 issue**: 171 · **提交数**: 1471
+- **发布数**: 13 · **已合并 PR**: 154 · **开放 PR**: 69 · **已关闭 issue**: 784 · **开放 issue**: 171 · **提交数**: 1471
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 3 | 1 | 0 | 0 |
-| last60d | 2026-10-02 | 0 | 0 | 6 | 1 | 3 | 0 |
-| 90d | 2026-09-02 | 0 | 0 | 6 | 1 | 4 | 0 |
-| last180d | 2026-06-04 | 0 | 0 | 14 | 5 | 6 | 0 |
-| 360d | 2025-12-06 | 0 | 6 | 23 | 6 | 11 | 14 |
-| last720d | 2024-12-11 | 0 | 8 | 26 | 16 | 22 | 20 |
+| 30d | 2026-11-02 | 0 | 0 | 4 | 1 | 0 | 0 |
+| last60d | 2026-10-03 | 0 | 0 | 7 | 1 | 3 | 0 |
+| 90d | 2026-09-03 | 0 | 0 | 7 | 1 | 4 | 0 |
+| last180d | 2026-06-05 | 0 | 0 | 15 | 5 | 6 | 0 |
+| 360d | 2025-12-07 | 0 | 6 | 24 | 6 | 11 | 14 |
+| last720d | 2024-12-12 | 0 | 8 | 27 | 16 | 22 | 20 |
 
 ## Release 资产
 
@@ -62,6 +62,25 @@ x install mosh
 | [mosh-1.4.0-osx-build-report.tbz](https://github.com/mobile-shell/mosh/releases/download/mosh-1.4.0/mosh-1.4.0-osx-build-report.tbz) | 163.6 KiB | `native/darwin/x64` |
 | [mosh-1.4.0.pkg](https://github.com/mobile-shell/mosh/releases/download/mosh-1.4.0/mosh-1.4.0.pkg) | 1.5 MiB | `other` |
 | [mosh-1.4.0.tar.gz](https://github.com/mobile-shell/mosh/releases/download/mosh-1.4.0/mosh-1.4.0.tar.gz) | 384.2 KiB | `native/unknown` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/mosh) 上共有 **178** 个发行版报告此项目。**157** 个 ✅ 已是最新上游版本，**16** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.4.0` | ✅ latest |
+| Debian 14 | `1.4.0` | ✅ latest |
+| Debian 13 | `1.4.0` | ✅ latest |
+| Ubuntu 26.04 LTS | `1.4.0` | ✅ latest |
+| Ubuntu 24.04 LTS | `1.4.0` | ✅ latest |
+| Arch | `1.4.0` | ✅ latest |
+| Homebrew | `1.4.0` | ✅ latest |
+| Fedora rawhide | `1.4.0` | ✅ latest |
+| Nix unstable | `1.4.0` | ✅ latest |
+| Void | `1.4.0` | ✅ latest |
+| Alpine edge | `1.4.0` | ✅ latest |
+| openSUSE Tumbleweed | `1.4.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -72,4 +91,4 @@ mosh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T17:18:27Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T21:55:17Z._

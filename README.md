@@ -24,16 +24,6 @@ Total: **13,881** lines of code across **107** files in the top 5 languages.
 | Sh | 579 | 168 | 82 | 12 |
 | Perl | 432 | 58 | 76 | 2 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.1 / 10**
-
-Lowest-scoring checks:
-
-- **Maintained** (3/10) — 0 commit(s) and 4 issue activity found in the last 90 days -- score normalized to 3
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## Source
 
 - **Upstream**: <https://github.com/mobile-shell/mosh>
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,723 · **Forks**: 890 · **Open issues**: 955 · **Contributors**: 68
+- **Stars**: 14,725 · **Forks**: 891 · **Open issues**: 956 · **Contributors**: 68
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 154 · **Open PRs**: 70 · **Closed issues**: 784 · **Open issues**: 171 · **Commits**: 1471
+- **Releases**: 13 · **Merged PRs**: 154 · **Open PRs**: 71 · **Closed issues**: 784 · **Open issues**: 172 · **Commits**: 1471
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 3 | 1 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 8 | 1 | 0 | 0 |
-| 90d | 2026-09-15 | 0 | 0 | 8 | 1 | 4 | 0 |
-| last180d | 2026-06-17 | 0 | 0 | 15 | 4 | 6 | 0 |
-| 360d | 2025-12-19 | 0 | 6 | 25 | 6 | 10 | 13 |
-| last720d | 2024-12-24 | 0 | 8 | 28 | 16 | 22 | 20 |
+| 30d | 2026-11-15 | 0 | 0 | 4 | 1 | 1 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 9 | 1 | 1 | 0 |
+| 90d | 2026-09-16 | 0 | 0 | 9 | 1 | 5 | 0 |
+| last180d | 2026-06-18 | 0 | 0 | 16 | 4 | 7 | 0 |
+| 360d | 2025-12-20 | 0 | 5 | 25 | 6 | 11 | 13 |
+| last720d | 2024-12-25 | 0 | 8 | 29 | 16 | 23 | 20 |
 
 ## Release assets
 
@@ -82,4 +72,4 @@ Install metadata for mosh lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:25:35Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:27:21Z._

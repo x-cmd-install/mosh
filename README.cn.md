@@ -24,6 +24,16 @@ x install mosh
 | Sh | 579 | 168 | 82 | 12 |
 | Perl | 432 | 58 | 76 | 2 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **4.1 / 10**
+
+评分最低的几项:
+
+- **Maintained** (3/10) — 0 commit(s) and 4 issue activity found in the last 90 days -- score normalized to 3
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/mobile-shell/mosh>
@@ -38,22 +48,22 @@ x install mosh
 
 ## 流行度
 
-- **Star**: 14,722 · **Fork**: 891 · **开放 issue**: 956 · **贡献者**: 68
+- **Star**: 14,724 · **Fork**: 891 · **开放 issue**: 956 · **贡献者**: 68
 
 ## 累计统计
 
-- **发布数**: 13 · **已合并 PR**: 154 · **开放 PR**: 71 · **已关闭 issue**: 784 · **开放 issue**: 172 · **提交数**: 1471
+- **发布数**: 13 · **已合并 PR**: 154 · **开放 PR**: 72 · **已关闭 issue**: 784 · **开放 issue**: 172 · **提交数**: 1471
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 4 | 1 | 1 | 0 |
-| last60d | 2026-10-18 | 0 | 0 | 9 | 1 | 1 | 0 |
-| 90d | 2026-09-18 | 0 | 0 | 9 | 1 | 4 | 0 |
-| last180d | 2026-06-20 | 0 | 0 | 16 | 4 | 7 | 0 |
-| 360d | 2025-12-22 | 0 | 5 | 25 | 6 | 11 | 13 |
-| last720d | 2024-12-27 | 0 | 8 | 29 | 16 | 22 | 20 |
+| 30d | 2026-11-18 | 0 | 0 | 5 | 1 | 1 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 10 | 1 | 1 | 0 |
+| 90d | 2026-09-19 | 0 | 0 | 10 | 1 | 4 | 0 |
+| last180d | 2026-06-21 | 0 | 0 | 17 | 4 | 7 | 0 |
+| 360d | 2025-12-23 | 0 | 5 | 26 | 6 | 11 | 13 |
+| last720d | 2024-12-28 | 0 | 8 | 30 | 16 | 22 | 20 |
 
 ## Release 资产
 
@@ -72,4 +82,4 @@ mosh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T07:33:23Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T05:13:59Z._

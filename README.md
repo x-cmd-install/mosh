@@ -24,6 +24,16 @@ Total: **13,881** lines of code across **107** files in the top 5 languages.
 | Sh | 579 | 168 | 82 | 12 |
 | Perl | 432 | 58 | 76 | 2 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.1 / 10**
+
+Lowest-scoring checks:
+
+- **Maintained** (3/10) — 0 commit(s) and 4 issue activity found in the last 90 days -- score normalized to 3
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/mobile-shell/mosh>
@@ -38,22 +48,22 @@ Total: **13,881** lines of code across **107** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 14,722 · **Forks**: 891 · **Open issues**: 956 · **Contributors**: 68
+- **Stars**: 14,724 · **Forks**: 891 · **Open issues**: 956 · **Contributors**: 68
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 154 · **Open PRs**: 71 · **Closed issues**: 784 · **Open issues**: 172 · **Commits**: 1471
+- **Releases**: 13 · **Merged PRs**: 154 · **Open PRs**: 72 · **Closed issues**: 784 · **Open issues**: 172 · **Commits**: 1471
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 4 | 1 | 1 | 0 |
-| last60d | 2026-10-18 | 0 | 0 | 9 | 1 | 1 | 0 |
-| 90d | 2026-09-18 | 0 | 0 | 9 | 1 | 4 | 0 |
-| last180d | 2026-06-20 | 0 | 0 | 16 | 4 | 7 | 0 |
-| 360d | 2025-12-22 | 0 | 5 | 25 | 6 | 11 | 13 |
-| last720d | 2024-12-27 | 0 | 8 | 29 | 16 | 22 | 20 |
+| 30d | 2026-11-18 | 0 | 0 | 5 | 1 | 1 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 10 | 1 | 1 | 0 |
+| 90d | 2026-09-19 | 0 | 0 | 10 | 1 | 4 | 0 |
+| last180d | 2026-06-21 | 0 | 0 | 17 | 4 | 7 | 0 |
+| 360d | 2025-12-23 | 0 | 5 | 26 | 6 | 11 | 13 |
+| last720d | 2024-12-28 | 0 | 8 | 30 | 16 | 22 | 20 |
 
 ## Release assets
 
@@ -72,4 +82,4 @@ Install metadata for mosh lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:33:23Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:13:58Z._

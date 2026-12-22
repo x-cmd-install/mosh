@@ -1,355 +1,40 @@
-- repo: alpine_3_19
-  subrepo: main
-  srcname: mosh
-  binname: mosh-server
-  visiblename: mosh-server
-  version: 1.4.0
-  origversion: 1.4.0-r6
-  status: newest
-  summary: Mosh server
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_20
-  subrepo: main
+- repo: distri
   srcname: mosh
   binname: mosh
   visiblename: mosh
-  version: 1.4.0
-  origversion: 1.4.0-r8
-  status: newest
-  summary: Mobile shell surviving disconnects with local echo and line editing
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_20
-  subrepo: main
+  version: 1.3.2
+  origversion: 1.3.2-8
+  status: outdated
+- repo: parrot
+  subrepo: parrot/main
   srcname: mosh
-  binname: mosh-bash-completion
-  visiblename: mosh-bash-completion
-  version: 1.4.0
-  origversion: 1.4.0-r8
-  status: newest
-  summary: Bash completions for mosh
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: mosh
-  binname: mosh-client
-  visiblename: mosh-client
-  version: 1.4.0
-  origversion: 1.4.0-r8
-  status: newest
-  summary: Mosh client
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: mosh
-  binname: mosh-client-doc
-  visiblename: mosh-client-doc
-  version: 1.4.0
-  origversion: 1.4.0-r8
-  status: newest
-  summary: Mosh client (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: mosh
-  binname: mosh-doc
-  visiblename: mosh-doc
-  version: 1.4.0
-  origversion: 1.4.0-r8
-  status: newest
-  summary: Mobile shell surviving disconnects with local echo and line editing (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: mosh
-  binname: mosh-server
-  visiblename: mosh-server
-  version: 1.4.0
-  origversion: 1.4.0-r8
-  status: newest
-  summary: Mosh server
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: mosh
-  binname: mosh-server-doc
-  visiblename: mosh-server-doc
-  version: 1.4.0
-  origversion: 1.4.0-r8
-  status: newest
-  summary: Mosh server (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: mosh
-  binname: mosh
+  binnames:
+    - mosh
   visiblename: mosh
   version: 1.4.0
-  origversion: 1.4.0-r12
+  origversion: 1.4.0-1
   status: newest
-  summary: Mobile shell surviving disconnects with local echo and line editing
   maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: mosh
-  binname: mosh-bash-completion
-  visiblename: mosh-bash-completion
-  version: 1.4.0
-  origversion: 1.4.0-r12
-  status: newest
-  summary: Bash completions for mosh
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: mosh
-  binname: mosh-client
-  visiblename: mosh-client
-  version: 1.4.0
-  origversion: 1.4.0-r12
-  status: newest
-  summary: Mosh client
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: mosh
-  binname: mosh-client-doc
-  visiblename: mosh-client-doc
-  version: 1.4.0
-  origversion: 1.4.0-r12
-  status: newest
-  summary: Mosh client (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: mosh
-  binname: mosh-doc
-  visiblename: mosh-doc
-  version: 1.4.0
-  origversion: 1.4.0-r12
-  status: newest
-  summary: Mobile shell surviving disconnects with local echo and line editing (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: mosh
-  binname: mosh-server
-  visiblename: mosh-server
-  version: 1.4.0
-  origversion: 1.4.0-r12
-  status: newest
-  summary: Mosh server
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: mosh
-  binname: mosh-server-doc
-  visiblename: mosh-server-doc
-  version: 1.4.0
-  origversion: 1.4.0-r12
-  status: newest
-  summary: Mosh server (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: mosh
-  binname: mosh
-  visiblename: mosh
-  version: 1.4.0
-  origversion: 1.4.0-r14
-  status: newest
-  summary: Mobile shell surviving disconnects with local echo and line editing
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: mosh
-  binname: mosh-bash-completion
-  visiblename: mosh-bash-completion
-  version: 1.4.0
-  origversion: 1.4.0-r14
-  status: newest
-  summary: Bash completions for mosh
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: mosh
-  binname: mosh-client
-  visiblename: mosh-client
-  version: 1.4.0
-  origversion: 1.4.0-r14
-  status: newest
-  summary: Mosh client
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: mosh
-  binname: mosh-client-doc
-  visiblename: mosh-client-doc
-  version: 1.4.0
-  origversion: 1.4.0-r14
-  status: newest
-  summary: Mosh client (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: mosh
-  binname: mosh-doc
-  visiblename: mosh-doc
-  version: 1.4.0
-  origversion: 1.4.0-r14
-  status: newest
-  summary: Mobile shell surviving disconnects with local echo and line editing (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: mosh
-  binname: mosh-server
-  visiblename: mosh-server
-  version: 1.4.0
-  origversion: 1.4.0-r14
-  status: newest
-  summary: Mosh server
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: mosh
-  binname: mosh-server-doc
-  visiblename: mosh-server-doc
-  version: 1.4.0
-  origversion: 1.4.0-r14
-  status: newest
-  summary: Mosh server (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: mosh
-  binname: mosh
-  visiblename: mosh
-  version: 1.4.0
-  origversion: 1.4.0-r18
-  status: newest
-  summary: Mobile shell surviving disconnects with local echo and line editing
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: mosh
-  binname: mosh-bash-completion
-  visiblename: mosh-bash-completion
-  version: 1.4.0
-  origversion: 1.4.0-r18
-  status: newest
-  summary: Bash completions for mosh
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: mosh
-  binname: mosh-client
-  visiblename: mosh-client
-  version: 1.4.0
-  origversion: 1.4.0-r18
-  status: newest
-  summary: Mosh client
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: mosh
-  binname: mosh-client-doc
-  visiblename: mosh-client-doc
-  version: 1.4.0
-  origversion: 1.4.0-r18
-  status: newest
-  summary: Mosh client (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: cygwin
-  srcname: mosh
-  binname: mosh-debuginfo
-  visiblename: mosh-debuginfo
-  version: 1.4.0
-  origversion: 1.4.0-3
-  status: newest
-  summary: Mobile Shell (mosh)
-  maintainers:
-    - achim.gratz@cygwin
-  licenses:
-    - GPL-3.0-or-later
+    - keithw@mit.edu
+    - achernya@debian.org
+    - bbaren@debian.org
   categories:
-    - Debug
+    - net
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: mosh
+  binnames:
+    - mosh
+  visiblename: mosh
+  version: 1.4.0
+  origversion: 1.4.0-1
+  status: newest
+  maintainers:
+    - keithw@mit.edu
+    - achernya@debian.org
+    - bbaren@debian.org
+  categories:
+    - net
 - repo: adelie_current
   subrepo: user
   srcname: mosh
@@ -376,17 +61,6 @@
     - djt@hxx.in
   licenses:
     - GPL-3.0+
-- repo: nix_stable_25_11
-  srcname: mosh
-  visiblename: mosh
-  version: 1.4.0
-  origversion: null
-  status: newest
-  summary: Mobile shell (ssh replacement)
-  maintainers:
-    - steven.keuchel@gmail.com
-  licenses:
-    - GPL-3.0-or-later
 - repo: adelie_current
   subrepo: user
   srcname: mosh
@@ -565,6 +239,21 @@
     - fcolista@alpinelinux.org
   licenses:
     - GPL-3.0-or-later
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: mosh
+  binnames:
+    - mosh
+  visiblename: mosh
+  version: 1.4.0
+  origversion: 1.4.0-1
+  status: newest
+  maintainers:
+    - keithw@mit.edu
+    - achernya@debian.org
+    - bbaren@debian.org
+  categories:
+    - net
 - repo: alpine_3_19
   subrepo: main
   srcname: mosh
@@ -578,237 +267,712 @@
     - fcolista@alpinelinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: mosh
-  binname: mosh-doc
-  visiblename: mosh-doc
-  version: 1.4.0
-  origversion: 1.4.0-r18
-  status: newest
-  summary: Mobile shell surviving disconnects with local echo and line editing (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: mosh
-  binname: mosh-nftrules
-  visiblename: mosh-nftrules
-  version: 1.4.0
-  origversion: 1.4.0-r18
-  status: newest
-  summary: Mobile shell surviving disconnects with local echo and line editing (nftables ruleset)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
+- repo: alpine_3_19
   subrepo: main
   srcname: mosh
   binname: mosh-server
   visiblename: mosh-server
   version: 1.4.0
-  origversion: 1.4.0-r18
+  origversion: 1.4.0-r6
   status: newest
   summary: Mosh server
   maintainers:
     - fcolista@alpinelinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: mosh
-  binname: mosh-server-doc
-  visiblename: mosh-server-doc
-  version: 1.4.0
-  origversion: 1.4.0-r18
-  status: newest
-  summary: Mosh server (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_24
+- repo: alpine_3_20
   subrepo: main
   srcname: mosh
   binname: mosh
   visiblename: mosh
   version: 1.4.0
-  origversion: 1.4.0-r18
+  origversion: 1.4.0-r8
   status: newest
   summary: Mobile shell surviving disconnects with local echo and line editing
   maintainers:
     - fcolista@alpinelinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_24
+- repo: alpine_3_20
   subrepo: main
   srcname: mosh
   binname: mosh-bash-completion
   visiblename: mosh-bash-completion
   version: 1.4.0
-  origversion: 1.4.0-r18
+  origversion: 1.4.0-r8
   status: newest
   summary: Bash completions for mosh
   maintainers:
     - fcolista@alpinelinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_24
+- repo: alpine_3_20
   subrepo: main
   srcname: mosh
   binname: mosh-client
   visiblename: mosh-client
   version: 1.4.0
-  origversion: 1.4.0-r18
+  origversion: 1.4.0-r8
   status: newest
   summary: Mosh client
   maintainers:
     - fcolista@alpinelinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_24
+- repo: alpine_3_20
   subrepo: main
   srcname: mosh
   binname: mosh-client-doc
   visiblename: mosh-client-doc
   version: 1.4.0
-  origversion: 1.4.0-r18
+  origversion: 1.4.0-r8
   status: newest
   summary: Mosh client (documentation)
   maintainers:
     - fcolista@alpinelinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_24
+- repo: alpine_3_20
   subrepo: main
   srcname: mosh
   binname: mosh-doc
   visiblename: mosh-doc
   version: 1.4.0
-  origversion: 1.4.0-r18
+  origversion: 1.4.0-r8
   status: newest
   summary: Mobile shell surviving disconnects with local echo and line editing (documentation)
   maintainers:
     - fcolista@alpinelinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: mosh
-  binname: mosh-nftrules
-  visiblename: mosh-nftrules
-  version: 1.4.0
-  origversion: 1.4.0-r18
-  status: newest
-  summary: Mobile shell surviving disconnects with local echo and line editing (nftables ruleset)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_24
+- repo: alpine_3_20
   subrepo: main
   srcname: mosh
   binname: mosh-server
   visiblename: mosh-server
   version: 1.4.0
-  origversion: 1.4.0-r18
+  origversion: 1.4.0-r8
   status: newest
   summary: Mosh server
   maintainers:
     - fcolista@alpinelinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_24
+- repo: alpine_3_20
   subrepo: main
   srcname: mosh
   binname: mosh-server-doc
   visiblename: mosh-server-doc
   version: 1.4.0
-  origversion: 1.4.0-r18
+  origversion: 1.4.0-r8
   status: newest
   summary: Mosh server (documentation)
   maintainers:
     - fcolista@alpinelinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_edge
+- repo: alpine_3_21
   subrepo: main
   srcname: mosh
   binname: mosh
   visiblename: mosh
   version: 1.4.0
-  origversion: 1.4.0-r21
+  origversion: 1.4.0-r12
   status: newest
   summary: Mobile shell surviving disconnects with local echo and line editing
   maintainers:
     - fcolista@alpinelinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_edge
+- repo: alpine_3_21
   subrepo: main
   srcname: mosh
   binname: mosh-bash-completion
   visiblename: mosh-bash-completion
   version: 1.4.0
-  origversion: 1.4.0-r21
+  origversion: 1.4.0-r12
   status: newest
   summary: Bash completions for mosh
   maintainers:
     - fcolista@alpinelinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_edge
-  subrepo: main
+- repo: devuan_4_0
+  subrepo: chimaera/main
   srcname: mosh
-  binname: mosh-client
-  visiblename: mosh-client
-  version: 1.4.0
-  origversion: 1.4.0-r21
-  status: newest
-  summary: Mosh client
+  binnames:
+    - mosh
+  visiblename: mosh
+  version: 1.3.2
+  origversion: 1.3.2-2.1
+  status: outdated
   maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: mosh
-  binname: mosh-client-doc
-  visiblename: mosh-client-doc
-  version: 1.4.0
-  origversion: 1.4.0-r21
-  status: newest
-  summary: Mosh client (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: mosh
-  binname: mosh-doc
-  visiblename: mosh-doc
-  version: 1.4.0
-  origversion: 1.4.0-r21
-  status: newest
-  summary: Mobile shell surviving disconnects with local echo and line editing (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: slackbuilds
-  srcname: network/mosh
-  visiblename: network/mosh
-  version: 1.4.0
-  origversion: null
-  status: newest
-  maintainers:
-    - urchlay@slackware.uk
+    - keithw@mit.edu
   categories:
-    - network
+    - net
+- repo: alpine_3_21
+  subrepo: main
+  srcname: mosh
+  binname: mosh-client
+  visiblename: mosh-client
+  version: 1.4.0
+  origversion: 1.4.0-r12
+  status: newest
+  summary: Mosh client
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: mosh
+  binname: mosh-client-doc
+  visiblename: mosh-client-doc
+  version: 1.4.0
+  origversion: 1.4.0-r12
+  status: newest
+  summary: Mosh client (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: mosh
+  binname: mosh-doc
+  visiblename: mosh-doc
+  version: 1.4.0
+  origversion: 1.4.0-r12
+  status: newest
+  summary: Mobile shell surviving disconnects with local echo and line editing (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: mosh
+  binname: mosh-server
+  visiblename: mosh-server
+  version: 1.4.0
+  origversion: 1.4.0-r12
+  status: newest
+  summary: Mosh server
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: mosh
+  binname: mosh-server-doc
+  visiblename: mosh-server-doc
+  version: 1.4.0
+  origversion: 1.4.0-r12
+  status: newest
+  summary: Mosh server (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: mosh
+  binname: mosh
+  visiblename: mosh
+  version: 1.4.0
+  origversion: 1.4.0-r14
+  status: newest
+  summary: Mobile shell surviving disconnects with local echo and line editing
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: mosh
+  binname: mosh-bash-completion
+  visiblename: mosh-bash-completion
+  version: 1.4.0
+  origversion: 1.4.0-r14
+  status: newest
+  summary: Bash completions for mosh
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: mosh
+  binname: mosh-client
+  visiblename: mosh-client
+  version: 1.4.0
+  origversion: 1.4.0-r14
+  status: newest
+  summary: Mosh client
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: mosh
+  binname: mosh-client-doc
+  visiblename: mosh-client-doc
+  version: 1.4.0
+  origversion: 1.4.0-r14
+  status: newest
+  summary: Mosh client (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: mosh
+  binname: mosh-doc
+  visiblename: mosh-doc
+  version: 1.4.0
+  origversion: 1.4.0-r14
+  status: newest
+  summary: Mobile shell surviving disconnects with local echo and line editing (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: mosh
+  binname: mosh-server
+  visiblename: mosh-server
+  version: 1.4.0
+  origversion: 1.4.0-r14
+  status: newest
+  summary: Mosh server
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: mosh
+  binnames:
+    - mosh
+  visiblename: mosh
+  version: 1.4.0
+  origversion: 1.4.0-1
+  status: newest
+  maintainers:
+    - keithw@mit.edu
+    - achernya@debian.org
+    - bbaren@debian.org
+  categories:
+    - net
+- repo: alpine_3_22
+  subrepo: main
+  srcname: mosh
+  binname: mosh-server-doc
+  visiblename: mosh-server-doc
+  version: 1.4.0
+  origversion: 1.4.0-r14
+  status: newest
+  summary: Mosh server (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: mosh
+  binname: mosh
+  visiblename: mosh
+  version: 1.4.0
+  origversion: 1.4.0-r18
+  status: newest
+  summary: Mobile shell surviving disconnects with local echo and line editing
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: mosh
+  binname: mosh-bash-completion
+  visiblename: mosh-bash-completion
+  version: 1.4.0
+  origversion: 1.4.0-r18
+  status: newest
+  summary: Bash completions for mosh
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: mosh
+  binname: mosh-client
+  visiblename: mosh-client
+  version: 1.4.0
+  origversion: 1.4.0-r18
+  status: newest
+  summary: Mosh client
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: debian_14
+  subrepo: forky/main
+  srcname: mosh
+  binnames:
+    - mosh
+  visiblename: mosh
+  version: 1.4.0
+  origversion: 1.4.0-1
+  status: newest
+  maintainers:
+    - keithw@mit.edu
+    - achernya@debian.org
+    - bbaren@debian.org
+  categories:
+    - net
+- repo: alpine_3_23
+  subrepo: main
+  srcname: mosh
+  binname: mosh-client-doc
+  visiblename: mosh-client-doc
+  version: 1.4.0
+  origversion: 1.4.0-r18
+  status: newest
+  summary: Mosh client (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: mosh
+  binname: mosh-doc
+  visiblename: mosh-doc
+  version: 1.4.0
+  origversion: 1.4.0-r18
+  status: newest
+  summary: Mobile shell surviving disconnects with local echo and line editing (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: mosh
+  binname: mosh-nftrules
+  visiblename: mosh-nftrules
+  version: 1.4.0
+  origversion: 1.4.0-r18
+  status: newest
+  summary: Mobile shell surviving disconnects with local echo and line editing (nftables ruleset)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: mosh
+  binname: mosh-server
+  visiblename: mosh-server
+  version: 1.4.0
+  origversion: 1.4.0-r18
+  status: newest
+  summary: Mosh server
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: mosh
+  binname: mosh-server-doc
+  visiblename: mosh-server-doc
+  version: 1.4.0
+  origversion: 1.4.0-r18
+  status: newest
+  summary: Mosh server (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: mosh
+  binname: mosh
+  visiblename: mosh
+  version: 1.4.0
+  origversion: 1.4.0-r18
+  status: newest
+  summary: Mobile shell surviving disconnects with local echo and line editing
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: mosh
+  binname: mosh-bash-completion
+  visiblename: mosh-bash-completion
+  version: 1.4.0
+  origversion: 1.4.0-r18
+  status: newest
+  summary: Bash completions for mosh
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: mosh
+  binname: mosh-client
+  visiblename: mosh-client
+  version: 1.4.0
+  origversion: 1.4.0-r18
+  status: newest
+  summary: Mosh client
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: mosh
+  binname: mosh-client-doc
+  visiblename: mosh-client-doc
+  version: 1.4.0
+  origversion: 1.4.0-r18
+  status: newest
+  summary: Mosh client (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: mosh
+  binname: mosh-doc
+  visiblename: mosh-doc
+  version: 1.4.0
+  origversion: 1.4.0-r18
+  status: newest
+  summary: Mobile shell surviving disconnects with local echo and line editing (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: mosh
+  binname: mosh-nftrules
+  visiblename: mosh-nftrules
+  version: 1.4.0
+  origversion: 1.4.0-r18
+  status: newest
+  summary: Mobile shell surviving disconnects with local echo and line editing (nftables ruleset)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: mosh
+  binname: mosh-server
+  visiblename: mosh-server
+  version: 1.4.0
+  origversion: 1.4.0-r18
+  status: newest
+  summary: Mosh server
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: mosh
+  binname: mosh-server-doc
+  visiblename: mosh-server-doc
+  version: 1.4.0
+  origversion: 1.4.0-r18
+  status: newest
+  summary: Mosh server (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: mosh
+  binname: mosh
+  visiblename: mosh
+  version: 1.4.0
+  origversion: 1.4.0-r21
+  status: newest
+  summary: Mobile shell surviving disconnects with local echo and line editing
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: mosh
+  binname: mosh-bash-completion
+  visiblename: mosh-bash-completion
+  version: 1.4.0
+  origversion: 1.4.0-r21
+  status: newest
+  summary: Bash completions for mosh
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: mosh
+  binname: mosh-client
+  visiblename: mosh-client
+  version: 1.4.0
+  origversion: 1.4.0-r21
+  status: newest
+  summary: Mosh client
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: mosh
+  binname: mosh-client-doc
+  visiblename: mosh-client-doc
+  version: 1.4.0
+  origversion: 1.4.0-r21
+  status: newest
+  summary: Mosh client (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: mosh
+  binname: mosh-doc
+  visiblename: mosh-doc
+  version: 1.4.0
+  origversion: 1.4.0-r21
+  status: newest
+  summary: Mobile shell surviving disconnects with local echo and line editing (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: mosh
+  binname: mosh-nftrules
+  visiblename: mosh-nftrules
+  version: 1.4.0
+  origversion: 1.4.0-r21
+  status: newest
+  summary: Mobile shell surviving disconnects with local echo and line editing (nftables ruleset)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: mosh
+  binname: mosh-server
+  visiblename: mosh-server
+  version: 1.4.0
+  origversion: 1.4.0-r21
+  status: newest
+  summary: Mosh server
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: mosh
+  binname: mosh-server-doc
+  visiblename: mosh-server-doc
+  version: 1.4.0
+  origversion: 1.4.0-r21
+  status: newest
+  summary: Mosh server (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: mosh
+  binname: mosh
+  visiblename: mosh
+  version: 1.4.0
+  origversion: 1.4.0-r21
+  status: newest
+  summary: Mobile shell surviving disconnects with local echo and line editing
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: mosh
+  binname: mosh-bash-completion
+  visiblename: mosh-bash-completion
+  version: 1.4.0
+  origversion: 1.4.0-r21
+  status: newest
+  summary: Bash completions for mosh
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: mosh
+  binname: mosh-client
+  visiblename: mosh-client
+  version: 1.4.0
+  origversion: 1.4.0-r21
+  status: newest
+  summary: Mosh client
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: mosh
+  binname: mosh-client-doc
+  visiblename: mosh-client-doc
+  version: 1.4.0
+  origversion: 1.4.0-r21
+  status: newest
+  summary: Mosh client (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: mosh
+  binname: mosh-doc
+  visiblename: mosh-doc
+  version: 1.4.0
+  origversion: 1.4.0-r21
+  status: newest
+  summary: Mobile shell surviving disconnects with local echo and line editing (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-or-later
 - repo: alpine_edge
   subrepo: main
   srcname: mosh
@@ -897,7 +1061,7 @@
   binname: mosh
   visiblename: mosh
   version: 1.4.0
-  origversion: 1.4.0-5
+  origversion: 1.4.0-6
   status: newest
   summary: Mobile shell, surviving disconnects with local echo and line editing
   maintainers:
@@ -910,7 +1074,7 @@
   binname: mosh
   visiblename: mosh
   version: 1.4.0
-  origversion: 1.4.0-36
+  origversion: 1.4.0-38
   status: newest
   summary: Mobile shell, surviving disconnects with local echo and line editing
   licenses:
@@ -933,7 +1097,7 @@
   binname: mosh
   visiblename: mosh
   version: 1.4.0
-  origversion: 1.4.0-36
+  origversion: 1.4.0-38
   status: newest
   summary: Mobile shell, surviving disconnects with local echo and line editing
   licenses:
@@ -944,7 +1108,7 @@
   binname: mosh
   visiblename: mosh
   version: 1.4.0
-  origversion: 1.4.0-r28
+  origversion: 1.4.0-r31
   status: newest
   summary: Mobile shell
   licenses:
@@ -955,7 +1119,7 @@
   binname: mosh-man
   visiblename: mosh-man
   version: 1.4.0
-  origversion: 1.4.0-r28
+  origversion: 1.4.0-r31
   status: newest
   summary: Mobile shell (manual pages)
   licenses:
@@ -983,15 +1147,20 @@
     - GPL-3.0-or-later
   categories:
     - Utils
-- repo: slackware_current
-  subrepo: slackware
-  binname: mosh
-  visiblename: mosh
+- repo: cygwin
+  srcname: mosh
+  binname: mosh-debuginfo
+  visiblename: mosh-debuginfo
   version: 1.4.0
-  origversion: null
+  origversion: 1.4.0-3
   status: newest
+  summary: Mobile Shell (mosh)
   maintainers:
-    - volkerdi@slackware.com
+    - achim.gratz@cygwin
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Debug
 - repo: debian_11
   subrepo: bullseye/main
   srcname: mosh
@@ -1035,71 +1204,6 @@
     - bbaren@debian.org
   categories:
     - net
-- repo: debian_14
-  subrepo: forky/main
-  srcname: mosh
-  binnames:
-    - mosh
-  visiblename: mosh
-  version: 1.4.0
-  origversion: 1.4.0-1
-  status: newest
-  maintainers:
-    - keithw@mit.edu
-    - achernya@debian.org
-    - bbaren@debian.org
-  categories:
-    - net
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: mosh
-  binnames:
-    - mosh
-  visiblename: mosh
-  version: 1.4.0
-  origversion: 1.4.0-1
-  status: newest
-  maintainers:
-    - keithw@mit.edu
-    - achernya@debian.org
-    - bbaren@debian.org
-  categories:
-    - net
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: mosh
-  binnames:
-    - mosh
-  visiblename: mosh
-  version: 1.3.2
-  origversion: 1.3.2-2.1
-  status: outdated
-  maintainers:
-    - keithw@mit.edu
-  categories:
-    - net
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: mosh
-  binnames:
-    - mosh
-  visiblename: mosh
-  version: 1.4.0
-  origversion: 1.4.0-1
-  status: newest
-  maintainers:
-    - keithw@mit.edu
-    - achernya@debian.org
-    - bbaren@debian.org
-  categories:
-    - net
-- repo: distri
-  srcname: mosh
-  binname: mosh
-  visiblename: mosh
-  version: 1.3.2
-  origversion: 1.3.2-8
-  status: outdated
 - repo: epel_7
   srcname: mosh
   visiblename: mosh
@@ -1355,15 +1459,6 @@
     - bbaren@debian.org
   categories:
     - net
-- repo: slackware64_current
-  subrepo: slackware64
-  binname: mosh
-  visiblename: mosh
-  version: 1.4.0
-  origversion: null
-  status: newest
-  maintainers:
-    - volkerdi@slackware.com
 - repo: kiss_community
   subrepo: community
   srcname: mosh
@@ -1415,6 +1510,17 @@
     - GPL-3
   categories:
     - net-misc
+- repo: openindiana
+  subrepo: hipster
+  srcname: mosh
+  binname: service/network/mosh
+  visiblename: mosh
+  version: 1.4.0
+  origversion: null
+  status: newest
+  summary: Mosh (mobile shell) - Remote terminal application that allows roaming, supports intermittent connectivity, and provides intelligent local echo and line editing of user keystrokes (replacement for SSH).
+  categories:
+    - System/Security
 - repo: liguros_develop
   srcname: net-misc/mosh
   visiblename: net-misc/mosh
@@ -1478,7 +1584,7 @@
   binname: mosh
   visiblename: mosh
   version: 1.4.0
-  origversion: 1.4.0-36
+  origversion: 1.4.0-37
   status: newest
   summary: Mobile shell, surviving disconnects with local echo and line editing
   licenses:
@@ -1489,7 +1595,7 @@
   binname: mosh
   visiblename: mosh
   version: 1.4.0
-  origversion: 1.4.0-36
+  origversion: 1.4.0-37
   status: newest
   summary: Mobile shell, surviving disconnects with local echo and line editing
   licenses:
@@ -1500,7 +1606,7 @@
   binname: mosh
   visiblename: mosh
   version: 1.4.0
-  origversion: 1.4.0-36
+  origversion: 1.4.0-38
   status: newest
   summary: Mobile shell, surviving disconnects with local echo and line editing
   licenses:
@@ -1511,7 +1617,7 @@
   binname: mosh
   visiblename: mosh
   version: 1.4.0
-  origversion: 1.4.0-7
+  origversion: 1.4.0-8
   status: newest
   summary: Mobile shell, surviving disconnects with local echo and line editing
   licenses:
@@ -1551,7 +1657,29 @@
     - steven.keuchel@gmail.com
   licenses:
     - GPL-3.0-or-later
+- repo: nix_stable_25_11
+  srcname: mosh
+  visiblename: mosh
+  version: 1.4.0
+  origversion: null
+  status: newest
+  summary: Mobile shell (ssh replacement)
+  maintainers:
+    - steven.keuchel@gmail.com
+  licenses:
+    - GPL-3.0-or-later
 - repo: nix_stable_26_05
+  srcname: mosh
+  visiblename: mosh
+  version: 1.4.0
+  origversion: null
+  status: newest
+  summary: Mobile shell (ssh replacement)
+  maintainers:
+    - steven.keuchel@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_26_11
   srcname: mosh
   visiblename: mosh
   version: 1.4.0
@@ -1585,17 +1713,19 @@
     - jca@wxcvbn.org
   categories:
     - net
-- repo: openindiana
-  subrepo: hipster
+- repo: pardus_21
+  subrepo: main
   srcname: mosh
-  binname: service/network/mosh
+  binnames:
+    - mosh
   visiblename: mosh
-  version: 1.4.0
-  origversion: null
-  status: newest
-  summary: Mosh (mobile shell) - Remote terminal application that allows roaming, supports intermittent connectivity, and provides intelligent local echo and line editing of user keystrokes (replacement for SSH).
+  version: 1.3.2
+  origversion: 1.3.2-2.1
+  status: outdated
+  maintainers:
+    - keithw@mit.edu
   categories:
-    - System/Security
+    - net
 - repo: openmamba
   subrepo: base
   srcname: mosh
@@ -1603,7 +1733,7 @@
     - mosh
   visiblename: mosh
   version: 1.4.0
-  origversion: 1.4.0-11mamba
+  origversion: 1.4.0-12mamba
   status: newest
   summary: A remote terminal application that allows roaming, supports intermittent connectivity, and more
   maintainers:
@@ -1657,7 +1787,7 @@
     - mosh-debugsource
   visiblename: mosh
   version: 1.4.0
-  origversion: 1.4.0-5
+  origversion: 1.4.0-6
   status: newest
   summary: Mobile shell that supports roaming and intelligent local echo
   maintainers:
@@ -1699,7 +1829,7 @@
     - mosh-debugsource
   visiblename: mosh
   version: 1.4.0
-  origversion: 1.4.0-5.22
+  origversion: 1.4.0-5.23
   status: newest
   summary: The mobile shell
   licenses:
@@ -1793,49 +1923,6 @@
     - rosenp@gmail.com
   categories:
     - net
-- repo: pardus_21
-  subrepo: main
-  srcname: mosh
-  binnames:
-    - mosh
-  visiblename: mosh
-  version: 1.3.2
-  origversion: 1.3.2-2.1
-  status: outdated
-  maintainers:
-    - keithw@mit.edu
-  categories:
-    - net
-- repo: parrot
-  subrepo: parrot/main
-  srcname: mosh
-  binnames:
-    - mosh
-  visiblename: mosh
-  version: 1.4.0
-  origversion: 1.4.0-1
-  status: newest
-  maintainers:
-    - keithw@mit.edu
-    - achernya@debian.org
-    - bbaren@debian.org
-  categories:
-    - net
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: mosh
-  binnames:
-    - mosh
-  visiblename: mosh
-  version: 1.4.0
-  origversion: 1.4.0-1
-  status: newest
-  maintainers:
-    - keithw@mit.edu
-    - achernya@debian.org
-    - bbaren@debian.org
-  categories:
-    - net
 - repo: pkgsrc_2026_2
   srcname: net/mosh
   binname: mosh
@@ -1865,7 +1952,7 @@
   binname: mosh
   visiblename: net/mosh
   version: 1.4.0
-  origversion: 1.4.0nb13
+  origversion: 1.4.0nb14
   status: newest
   summary: Remote terminal application which allows roaming
   maintainers:
@@ -1999,6 +2086,34 @@
     - GPLv3+
   categories:
     - Networking/Remote access
+- repo: slackbuilds
+  srcname: network/mosh
+  visiblename: network/mosh
+  version: 1.4.0
+  origversion: null
+  status: newest
+  maintainers:
+    - urchlay@slackware.uk
+  categories:
+    - network
+- repo: slackware_current
+  subrepo: slackware
+  binname: mosh
+  visiblename: mosh
+  version: 1.4.0
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware64_current
+  subrepo: slackware64
+  binname: mosh
+  visiblename: mosh
+  version: 1.4.0
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
 - repo: slitaz_i486
   srcname: mosh
   binname: mosh
@@ -2036,7 +2151,7 @@
   status: newest
   summary: Mosh is a remote terminal application that supports intermittent connectivity.
   maintainers:
-    - jared@jaredcervantes.com
+    - maddock.evan@vivaldi.net
   licenses:
     - GPL-3.0-or-later
   categories:
@@ -2050,7 +2165,7 @@
   status: newest
   summary: Debug symbols for mosh
   maintainers:
-    - jared@jaredcervantes.com
+    - maddock.evan@vivaldi.net
   licenses:
     - GPL-3.0-or-later
   categories:
@@ -2271,7 +2386,7 @@
   binname: mosh
   visiblename: mosh
   version: 1.4.0
-  origversion: 1.4.0_9
+  origversion: 1.4.0_10
   status: newest
   summary: Mobile shell, remote terminal application that allows roaming
   maintainers:

@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,729 · **Forks**: 891 · **Open issues**: 956 · **Contributors**: 68
+- **Stars**: 14,731 · **Forks**: 891 · **Open issues**: 956 · **Contributors**: 68
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 4 | 1 | 1 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 7 | 1 | 1 | 0 |
-| 90d | 2026-09-23 | 0 | 0 | 10 | 1 | 4 | 0 |
-| last180d | 2026-06-25 | 0 | 0 | 17 | 2 | 7 | 0 |
-| 360d | 2025-12-27 | 0 | 5 | 26 | 6 | 11 | 12 |
-| last720d | 2025-01-01 | 0 | 8 | 30 | 16 | 22 | 20 |
+| 30d | 2026-11-23 | 0 | 0 | 4 | 1 | 1 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 7 | 1 | 1 | 0 |
+| 90d | 2026-09-24 | 0 | 0 | 10 | 1 | 4 | 0 |
+| last180d | 2026-06-26 | 0 | 0 | 17 | 2 | 7 | 0 |
+| 360d | 2025-12-28 | 0 | 5 | 26 | 6 | 11 | 12 |
+| last720d | 2025-01-02 | 0 | 8 | 30 | 16 | 22 | 20 |
 
 ## Release assets
 
@@ -72,25 +72,6 @@ Lowest-scoring checks:
 | [mosh-1.4.0-osx-build-report.tbz](https://github.com/mobile-shell/mosh/releases/download/mosh-1.4.0/mosh-1.4.0-osx-build-report.tbz) | 163.6 KiB | `native/darwin/x64` |
 | [mosh-1.4.0.pkg](https://github.com/mobile-shell/mosh/releases/download/mosh-1.4.0/mosh-1.4.0.pkg) | 1.5 MiB | `other` |
 | [mosh-1.4.0.tar.gz](https://github.com/mobile-shell/mosh/releases/download/mosh-1.4.0/mosh-1.4.0.tar.gz) | 384.2 KiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **187** distros on [repology.org](https://repology.org/project/mosh). **166** are ✅ on the latest upstream release, **16** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.4.0` | ✅ latest |
-| Debian 14 | `1.4.0` | ✅ latest |
-| Debian 13 | `1.4.0` | ✅ latest |
-| Ubuntu 26.04 LTS | `1.4.0` | ✅ latest |
-| Ubuntu 24.04 LTS | `1.4.0` | ✅ latest |
-| Arch | `1.4.0` | ✅ latest |
-| Homebrew | `1.4.0` | ✅ latest |
-| Fedora rawhide | `1.4.0` | ✅ latest |
-| Nix unstable | `1.4.0` | ✅ latest |
-| Void | `1.4.0` | ✅ latest |
-| Alpine edge | `1.4.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.4.0` | ✅ latest |
 
 ## Improve this data
 
@@ -101,4 +82,4 @@ Install metadata for mosh lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:43:34Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:54:57Z._

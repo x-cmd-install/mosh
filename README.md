@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,743 · **Forks**: 891 · **Open issues**: 956 · **Contributors**: 68
+- **Stars**: 14,760 · **Forks**: 891 · **Open issues**: 956 · **Contributors**: 68
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 6 | 1 | 1 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 9 | 1 | 1 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 12 | 1 | 4 | 0 |
-| last180d | 2026-07-02 | 0 | 0 | 19 | 2 | 7 | 0 |
-| 360d | 2026-01-03 | 0 | 5 | 28 | 6 | 11 | 12 |
-| last720d | 2025-01-08 | 0 | 8 | 31 | 16 | 22 | 20 |
+| 30d | 2026-11-30 | 0 | 0 | 6 | 0 | 1 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 9 | 1 | 1 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 12 | 1 | 4 | 0 |
+| last180d | 2026-07-03 | 0 | 0 | 19 | 2 | 7 | 0 |
+| 360d | 2026-01-04 | 0 | 5 | 28 | 6 | 11 | 12 |
+| last720d | 2025-01-09 | 0 | 8 | 31 | 16 | 22 | 20 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for mosh lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:07:48Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:09:44Z._

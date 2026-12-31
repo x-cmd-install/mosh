@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,760 · **Forks**: 891 · **Open issues**: 956 · **Contributors**: 68
+- **Stars**: 14,766 · **Forks**: 891 · **Open issues**: 956 · **Contributors**: 68
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 154 · **Open PRs**: 74 · **Closed issues**: 784 · **Open issues**: 172 · **Commits**: 1471
+- **Releases**: 13 · **Merged PRs**: 154 · **Open PRs**: 75 · **Closed issues**: 784 · **Open issues**: 172 · **Commits**: 1471
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 6 | 0 | 1 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 9 | 1 | 1 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 12 | 1 | 4 | 0 |
-| last180d | 2026-07-03 | 0 | 0 | 19 | 2 | 7 | 0 |
-| 360d | 2026-01-04 | 0 | 5 | 28 | 6 | 11 | 12 |
-| last720d | 2025-01-09 | 0 | 8 | 31 | 16 | 22 | 20 |
+| 30d | 2026-12-01 | 0 | 0 | 7 | 0 | 1 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 10 | 1 | 1 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 13 | 1 | 4 | 0 |
+| last180d | 2026-07-04 | 0 | 0 | 20 | 2 | 7 | 0 |
+| 360d | 2026-01-05 | 0 | 5 | 29 | 6 | 11 | 12 |
+| last720d | 2025-01-10 | 0 | 8 | 32 | 16 | 22 | 20 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for mosh lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:09:44Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:10:04Z._
